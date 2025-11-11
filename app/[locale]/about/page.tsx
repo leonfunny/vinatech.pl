@@ -53,7 +53,7 @@ export default function AboutPage({ params: { locale } }: { params: { locale: st
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-3xl font-heading font-bold mb-6">Sứ mệnh</h2>
             <p className="text-2xl font-semibold gradient-text mb-6">
-              "Biến công nghệ phức tạp thành công cụ đơn giản cho mọi người."
+              &quot;Biến công nghệ phức tạp thành công cụ đơn giản cho mọi người.&quot;
             </p>
             <p className="text-lg text-muted">
               Chúng tôi tin rằng mọi doanh nghiệp nhỏ đều xứng đáng có công nghệ tầm tập đoàn. Không cần đội IT, không cần ngân sách khủng – chỉ cần AI.

@@ -178,7 +178,7 @@ export default function FacebookAiPage({ params: { locale } }: { params: { local
                 </div>
               </div>
               <p className="text-muted text-center">
-                "Hệ thống hoạt động hoàn toàn tự động, không cần đội marketing riêng. AI tự tạo hàng nghìn video quảng cáo mỗi tháng cho 15 quốc gia."
+                &quot;Hệ thống hoạt động hoàn toàn tự động, không cần đội marketing riêng. AI tự tạo hàng nghìn video quảng cáo mỗi tháng cho 15 quốc gia.&quot;
               </p>
             </Card>
           </div>

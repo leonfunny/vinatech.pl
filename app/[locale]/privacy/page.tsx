@@ -11,7 +11,7 @@ export default function PrivacyPage() {
 
           <h2 className="text-2xl font-semibold text-ink mt-8 mb-4">1. Introduction</h2>
           <p>
-            Bottu.ai / Zentre.ai ("we", "our", "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our AI automation platform.
+            Bottu.ai / Zentre.ai (&quot;we&quot;, &quot;our&quot;, &quot;us&quot;) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our AI automation platform.
           </p>
 
           <h2 className="text-2xl font-semibold text-ink mt-8 mb-4">2. Information We Collect</h2>

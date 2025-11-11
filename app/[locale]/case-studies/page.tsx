@@ -152,7 +152,7 @@ export default function CaseStudiesPage({ params: { locale } }: { params: { loca
                 </div>
 
                 <Card className="bg-panel/50 border-accent/30">
-                  <p className="text-sm italic text-muted mb-2">"{c.quote}"</p>
+                  <p className="text-sm italic text-muted mb-2">&quot;{c.quote}&quot;</p>
                   <p className="text-xs text-accent">— {c.author}</p>
                 </Card>
               </div>
