@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "home": "Strona główna",
+    "solutions": "Rozwiązania",
+    "facebookAi": "Facebook AI Ads",
+    "caseStudies": "Studia przypadków",
+    "technology": "Technologia",
+    "about": "O nas",
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "getDemo": "Umów demo"
+  },
+  "hero": {
+    "badge": "Pay-Per-Performance • Płacisz tylko za wyniki",
+    "title": "AI I AUTOMATYZACJA DLA FIRM",
+    "titleHighlight": "PŁACISZ TYLKO ZA WYNIKI",
+    "subtitle": "Pomagamy małym i średnim firmom działać, reklamować się i obsługiwać klientów za pomocą AI — tak prosto jak wysłanie wiadomości na Telegramie. Nie potrzebujesz zespołu IT ani marketingowców. Wszystko działa 24/7.",
+    "cta": "Zarezerwuj bezpłatne demo 20'",
+    "ctaSecondary": "Zobacz jak to działa",
+    "pill1": "Zwiększ klientów o 200–300%",
+    "pill2": "Zmniejsz koszty marketingu o 90%",
+    "pill3": "Wdrożenie w 1–2 dni"
+  },
+  "benefits": {
+    "title": "Dlaczego firmy wybierają nas?",
+    "benefit1Title": "🚀 Zwiększ klientów o 200–300%",
+    "benefit1Desc": "AI celuje w właściwą grupę odbiorców, reklama na wielu platformach.",
+    "benefit2Title": "💰 Zmniejsz koszty o 90%",
+    "benefit2Desc": "Nie musisz zatrudniać projektantów, menedżerów reklam ani zespołów social media.",
+    "benefit3Title": "🤖 Pełna automatyzacja",
+    "benefit3Desc": "Rezerwacje, posty, odpowiedzi na pytania klientów i raporty — wszystko automatyczne.",
+    "benefit4Title": "💬 24/7 • 3 języki",
+    "benefit4Desc": "Wietnamski • Polski • Angielski."
+  },
+  "howItWorks": {
+    "title": "Łatwa obsługa — tylko wiadomości",
+    "step1Title": "1) Wyślij wiadomość na Telegramie",
+    "step1Desc": "\"Zmień cenę Pho na 45 ZŁ\", \"Opublikuj promocję\".",
+    "step2Title": "2) AI przetwarza",
+    "step2Desc": "Aktualizuje stronę, treści, harmonogram publikacji.",
+    "step3Title": "3) Automatyczna reklama",
+    "step3Desc": "Facebook/IG/TikTok/YouTube — włącza/wyłącza i optymalizuje codziennie.",
+    "step4Title": "4) Raporty",
+    "step4Desc": "Przychody, CTR, CPA, ROI wysyłane przez Telegram każdego ranka."
+  },
+  "solutions": {
+    "title": "Rozwiązania według branży",
+    "restaurant": {
+      "title": "🍜 Restauracja / Kawiarnia",
+      "feature1": "Menu/ceny/promocje przez Telegram",
+      "feature2": "Automatyczne rezerwacje i odpowiedzi",
+      "feature3": "Publikacje na wielu platformach",
+      "case": "Case: VietTaste, +230% klientów/2 miesiące"
+    },
+    "beauty": {
+      "title": "💅 Paznokcie / Salon / Spa",
+      "feature1": "Automatyczne rezerwacje i przypomnienia",
+      "feature2": "Codzienne filmy/stories usług",
+      "feature3": "Raporty przychodów i powracających klientów",
+      "case": "Case: NailStudio Ania, rezerwacje x3"
+    },
+    "retail": {
+      "title": "🛍️ Handel detaliczny / hurtowy",
+      "feature1": "Aktualizacja produktów/cen/promocji",
+      "feature2": "Reklama wielokanałowa",
+      "feature3": "Top produkty i automatyczne raporty przychodów",
+      "case": "Case: Mini Market 24, -60% kosztów reklamy"
+    },
+    "cta": "Wybierz branżę i umów demo",
+    "ctaSecondary": "Zobacz pełne studia przypadków"
+  },
+  "facebookAi": {
+    "title": "Facebook AI Ads — Automatyczne tworzenie wideo i optymalizacja budżetu",
+    "feature1": "🎬 AI automatycznie tworzy filmy z obrazków produktów (logo/muzyka/napisy).",
+    "feature2": "🤖 AI mierzy i włącza/wyłącza reklamy codziennie (CPC/CTR/CPA/ROI).",
+    "feature3": "📊 Automatyczne raporty przez Telegram/Email.",
+    "cta": "Zobacz demo reklam AI",
+    "ctaSecondary": "Dokumentacja techniczna",
+    "case": "Case: RoyalFashion — -42% kosztów reklamy, +260% przychodów."
+  },
+  "caseStudies": {
+    "title": "Studia przypadków i wyniki",
+    "royal": {
+      "title": "RoyalFashion • 15 krajów",
+      "desc": "Wielojęzyczny system marketingu AI. -42% kosztów reklamy, +260% przychodów."
+    },
+    "viet": {
+      "title": "VietTaste • Kraków",
+      "desc": "AI publikuje filmy z jedzeniem codziennie, +230% klientów w 2 miesiące."
+    },
+    "nail": {
+      "title": "NailStudio Ania • Warszawa",
+      "desc": "Rezerwacje x3, -50% kosztów reklamy, 70% nowych klientów przez AI."
+    },
+    "cta": "Otrzymaj bezpłatną propozycję w 48h",
+    "ctaSecondary": "Więcej lekcji i spostrzeżeń"
+  },
+  "footer": {
+    "tagline": "AI pomaga małym firmom działać jak duże korporacje.",
+    "solutions": "Rozwiązania",
+    "resources": "Zasoby",
+    "contact": "Kontakt",
+    "privacy": "Prywatność",
+    "terms": "Warunki",
+    "cookies": "Pliki cookie"
+  }
+}

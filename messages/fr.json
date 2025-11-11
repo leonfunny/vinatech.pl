@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "solutions": "Solutions",
+    "facebookAi": "Facebook AI Ads",
+    "caseStudies": "Études de cas",
+    "technology": "Technologie",
+    "about": "À propos",
+    "blog": "Blog",
+    "contact": "Contact",
+    "getDemo": "Réserver une démo"
+  },
+  "hero": {
+    "badge": "Pay-Per-Performance • Vous ne payez que pour les résultats",
+    "title": "AI & AUTOMATISATION POUR LES ENTREPRISES",
+    "titleHighlight": "VOUS NE PAYEZ QUE POUR LES RÉSULTATS",
+    "subtitle": "Nous aidons les petites et moyennes entreprises à fonctionner, faire de la publicité et servir les clients avec l'IA — aussi simple que d'envoyer un message Telegram. Pas besoin d'équipe IT. Pas besoin de personnel marketing. Tout fonctionne 24/7.",
+    "cta": "Réserver une démo gratuite de 20'",
+    "ctaSecondary": "Voir comment ça marche",
+    "pill1": "Augmenter les clients de 200–300%",
+    "pill2": "Réduire les coûts marketing de 90%",
+    "pill3": "Déploiement en 1–2 jours"
+  },
+  "benefits": {
+    "title": "Pourquoi les entreprises nous choisissent?",
+    "benefit1Title": "🚀 Augmenter les clients de 200–300%",
+    "benefit1Desc": "L'IA cible le bon public, publicité multi-plateformes.",
+    "benefit2Title": "💰 Réduire les coûts de 90%",
+    "benefit2Desc": "Pas besoin d'embaucher des designers, gestionnaires de publicités ou équipes de médias sociaux.",
+    "benefit3Title": "🤖 Entièrement automatisé",
+    "benefit3Desc": "Réservations, publications, réponses clients et rapports — tout automatique.",
+    "benefit4Title": "💬 24/7 • 3 langues",
+    "benefit4Desc": "Vietnamien • Polonais • Anglais."
+  },
+  "howItWorks": {
+    "title": "Opération facile — juste en envoyant des messages",
+    "step1Title": "1) Envoyer un message sur Telegram",
+    "step1Desc": "\"Changer le prix du Pho à 45 ZŁ\", \"Publier une promotion\".",
+    "step2Title": "2) L'IA traite",
+    "step2Desc": "Met à jour le site web, le contenu, le calendrier de publication.",
+    "step3Title": "3) Publicité automatique",
+    "step3Desc": "Facebook/IG/TikTok/YouTube — active/désactive et optimise quotidiennement.",
+    "step4Title": "4) Rapports",
+    "step4Desc": "Revenus, CTR, CPA, ROI envoyés via Telegram chaque matin."
+  },
+  "solutions": {
+    "title": "Solutions par secteur",
+    "restaurant": {
+      "title": "🍜 Restaurant / Café",
+      "feature1": "Menu/prix/promotions via Telegram",
+      "feature2": "Réservations et réponses automatiques",
+      "feature3": "Publication multi-plateformes",
+      "case": "Cas: VietTaste, +230% clients/2 mois"
+    },
+    "beauty": {
+      "title": "💅 Ongles / Salon / Spa",
+      "feature1": "Réservations et rappels automatiques",
+      "feature2": "Vidéos/stories de services quotidiens",
+      "feature3": "Rapports de revenus et clients récurrents",
+      "case": "Cas: NailStudio Ania, réservations x3"
+    },
+    "retail": {
+      "title": "🛍️ Commerce de détail / Gros",
+      "feature1": "Mise à jour produits/prix/promotions",
+      "feature2": "Publicité multicanal",
+      "feature3": "Top produits et rapports de revenus automatiques",
+      "case": "Cas: Mini Market 24, -60% coûts publicitaires"
+    },
+    "cta": "Choisir votre secteur et réserver une démo",
+    "ctaSecondary": "Voir toutes les études de cas"
+  },
+  "facebookAi": {
+    "title": "Facebook AI Ads — Création vidéo automatique et optimisation du budget",
+    "feature1": "🎬 L'IA crée automatiquement des vidéos à partir d'images de produits (logo/musique/sous-titres).",
+    "feature2": "🤖 L'IA mesure et active/désactive les publicités quotidiennement (CPC/CTR/CPA/ROI).",
+    "feature3": "📊 Rapports automatiques via Telegram/Email.",
+    "cta": "Voir la démo des publicités AI",
+    "ctaSecondary": "Documentation technique",
+    "case": "Cas: RoyalFashion — -42% coûts publicitaires, +260% revenus."
+  },
+  "caseStudies": {
+    "title": "Études de cas et résultats",
+    "royal": {
+      "title": "RoyalFashion • 15 pays",
+      "desc": "Système de marketing AI multilingue. -42% coûts publicitaires, +260% revenus."
+    },
+    "viet": {
+      "title": "VietTaste • Cracovie",
+      "desc": "L'IA publie des vidéos de nourriture quotidiennement, +230% clients en 2 mois."
+    },
+    "nail": {
+      "title": "NailStudio Ania • Varsovie",
+      "desc": "Réservations x3, -50% coûts publicitaires, 70% nouveaux clients via AI."
+    },
+    "cta": "Recevoir une proposition gratuite en 48h",
+    "ctaSecondary": "Plus de leçons et d'insights"
+  },
+  "footer": {
+    "tagline": "L'IA aide les petites entreprises à fonctionner comme de grandes corporations.",
+    "solutions": "Solutions",
+    "resources": "Ressources",
+    "contact": "Contact",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "cookies": "Cookies"
+  }
+}

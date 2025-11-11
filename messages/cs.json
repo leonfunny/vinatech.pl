@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "home": "Domů",
+    "solutions": "Řešení",
+    "facebookAi": "Facebook AI reklamy",
+    "caseStudies": "Případové studie",
+    "technology": "Technologie",
+    "about": "O nás",
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "getDemo": "Objednat demo"
+  },
+  "hero": {
+    "badge": "Pay-Per-Performance • Platíte pouze za výsledky",
+    "title": "AI A AUTOMATIZACE PRO FIRMY",
+    "titleHighlight": "PLATÍTE POUZE ZA VÝSLEDKY",
+    "subtitle": "Pomáháme malým a středním firmám provozovat, inzerovat a obsluhovat zákazníky pomocí AI — tak jednoduše jako poslat zprávu přes Telegram. Nepotřebujete IT tým ani marketingový personál. Všechno běží 24/7.",
+    "cta": "Objednat bezplatné 20' demo",
+    "ctaSecondary": "Jak to funguje",
+    "pill1": "Zvýšení zákazníků o 200–300%",
+    "pill2": "Snížení marketingových nákladů o 90%",
+    "pill3": "Nasazení za 1–2 dny"
+  },
+  "benefits": {
+    "title": "Proč si nás firmy vybírají?",
+    "benefit1Title": "🚀 Zvýšení zákazníků o 200–300%",
+    "benefit1Desc": "AI cílí na správné publikum, reklama na více platformách.",
+    "benefit2Title": "💰 Snížení nákladů o 90%",
+    "benefit2Desc": "Nemusíte najímat designéry, manažery reklam nebo týmy sociálních médií.",
+    "benefit3Title": "🤖 Plná automatizace",
+    "benefit3Desc": "Rezervace, příspěvky, odpovědi zákazníkům a zprávy — vše automaticky.",
+    "benefit4Title": "💬 24/7 • 3 jazyky",
+    "benefit4Desc": "Vietnamština • Polština • Angličtina."
+  },
+  "howItWorks": {
+    "title": "Snadná obsluha — jen posláním zprávy",
+    "step1Title": "1) Poslat zprávu na Telegramu",
+    "step1Desc": "\"Změnit cenu Pho na 45 ZŁ\", \"Zveřejnit akci\".",
+    "step2Title": "2) AI zpracovává",
+    "step2Desc": "Aktualizuje webové stránky, obsah, plán zveřejňování.",
+    "step3Title": "3) Automatická reklama",
+    "step3Desc": "Facebook/IG/TikTok/YouTube — zapíná/vypíná a optimalizuje denně.",
+    "step4Title": "4) Zprávy",
+    "step4Desc": "Příjmy, CTR, CPA, ROI zasílané přes Telegram každé ráno."
+  },
+  "solutions": {
+    "title": "Řešení podle odvětví",
+    "restaurant": {
+      "title": "🍜 Restaurace / Kavárna",
+      "feature1": "Menu/ceny/akce přes Telegram",
+      "feature2": "Automatické rezervace a odpovědi",
+      "feature3": "Zveřejňování na více platformách",
+      "case": "Případ: VietTaste, +230% zákazníků/2 měsíce"
+    },
+    "beauty": {
+      "title": "💅 Nehty / Salon / Spa",
+      "feature1": "Automatické rezervace a připomínky",
+      "feature2": "Denní videa/příběhy služeb",
+      "feature3": "Zprávy o příjmech a vracejících se zákaznících",
+      "case": "Případ: NailStudio Ania, rezervace x3"
+    },
+    "retail": {
+      "title": "🛍️ Maloobchod / Velkoobchod",
+      "feature1": "Aktualizace produktů/cen/akcí",
+      "feature2": "Vícekanálová reklama",
+      "feature3": "Top produkty a automatické zprávy o příjmech",
+      "case": "Případ: Mini Market 24, -60% nákladů na reklamu"
+    },
+    "cta": "Vyberte odvětví a objednejte demo",
+    "ctaSecondary": "Zobrazit úplné případové studie"
+  },
+  "facebookAi": {
+    "title": "Facebook AI reklamy — Automatické vytváření videí a optimalizace rozpočtu",
+    "feature1": "🎬 AI automaticky vytváří videa z obrázků produktů (logo/hudba/titulky).",
+    "feature2": "🤖 AI měří a zapíná/vypíná reklamy denně (CPC/CTR/CPA/ROI).",
+    "feature3": "📊 Automatické zprávy přes Telegram/Email.",
+    "cta": "Zobrazit demo AI reklam",
+    "ctaSecondary": "Technická dokumentace",
+    "case": "Případ: RoyalFashion — -42% nákladů na reklamu, +260% příjmů."
+  },
+  "caseStudies": {
+    "title": "Případové studie a výsledky",
+    "royal": {
+      "title": "RoyalFashion • 15 zemí",
+      "desc": "Vícejazyčný AI marketingový systém. -42% nákladů na reklamu, +260% příjmů."
+    },
+    "viet": {
+      "title": "VietTaste • Krakov",
+      "desc": "AI zveřejňuje videa jídel denně, +230% zákazníků za 2 měsíce."
+    },
+    "nail": {
+      "title": "NailStudio Ania • Varšava",
+      "desc": "Rezervace x3, -50% nákladů na reklamu, 70% nových zákazníků přes AI."
+    },
+    "cta": "Získejte bezplatný návrh do 48h",
+    "ctaSecondary": "Více lekcí a poznatků"
+  },
+  "footer": {
+    "tagline": "AI pomáhá malým firmám fungovat jako velké korporace.",
+    "solutions": "Řešení",
+    "resources": "Zdroje",
+    "contact": "Kontakt",
+    "privacy": "Soukromí",
+    "terms": "Podmínky",
+    "cookies": "Cookies"
+  }
+}
